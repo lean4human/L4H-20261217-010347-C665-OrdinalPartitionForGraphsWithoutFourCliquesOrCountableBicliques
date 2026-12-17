@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010347-C665-OrdinalPartitionForGraphsWithoutFourCliquesOrCountableBicliques",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "df77b6bbc09ec1f7ac7936eeadf172422e107ab2c6e7f0c619934cf0ff2f933b",
+      "source": {
+        "revision": "d8bbbc9aed2241cac60b7d3e4446ff851813c6ef",
+        "path": "README.md",
+        "sha256": "89a3b6a6a64108c51cf00e7504bfda119ef1a2fa8d0f4b7e7e4e181900d7fc61",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 224, item 3, final parenthesis, the question after Baumgartner’s result that excludes both a four-clique and a countable complete bipartite subgraph. Problem 597, first question in the statement, from “Let G be a graph on at most” through the displayed partition relation.",
+        "prior_credit": "Erdős and Hajnal proved the triangle case. The same passage reports Baumgartner’s counterexample for the countable complete bipartite graph in the earlier formulation."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a simple graph with at most $\\aleph_1$ vertices containing neither $K_4$ nor $K_{\\aleph_0,\\aleph_0}$ as a subgraph. In every red–blue coloring of the unordered pairs of distinct elements of $\\omega_1^2$, must there be a red clique of order type $\\omega_1\\cdot\\omega$ or a blue copy of $G$?\n\nIn partition notation, the question is whether $\\omega_1^2\\to(\\omega_1\\cdot\\omega,G)^2$ holds for every such $G$.",
+          "title": "Ordinal partition for graphs excluding four-cliques and countable complete bipartite subgraphs (Erdős Problem 597)",
+          "value": "The target specifies the ordinal order of the red clique separately from the graph structure of the blue copy. It covers all admissible graphs, including infinite ones."
+        },
+        "zh": {
+          "statement": "设 $G$ 是顶点数至多为 $\\aleph_1$ 的简单图，且不含 $K_4$ 或 $K_{\\aleph_0,\\aleph_0}$ 作为子图。将 $\\omega_1^2$ 中所有由不同元素组成的无序对染成红、蓝两色，是否必有一个序型为 $\\omega_1\\cdot\\omega$ 的红团，或一个 $G$ 的蓝色副本？\n\n用分拆关系记号表述，问题是对每个这样的 $G$，$\\omega_1^2\\to(\\omega_1\\cdot\\omega,G)^2$ 是否成立。",
+          "title": "排除四阶团和可数完全二部子图的图的序数分拆问题（Erdős 第 597 题）",
+          "value": "该目标明确区分红团的序型与蓝色副本保留的图结构，覆盖满足条件的全部图，包括无限图。"
+        }
+      }
+    }
+  }
 }
